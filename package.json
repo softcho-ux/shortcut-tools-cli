@@ -1,0 +1,15 @@
+{
+  "name": "shortcut-tools",
+  "version": "1.0.0",
+  "description": "Keyboard shortcuts & CLI commands for 271 platforms, right in your terminal. VS Code, Vim, tmux, Figma, Slack and more.",
+  "bin": { "shortcut-tools": "bin/shortcut-tools.js" },
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "keywords": ["keyboard-shortcuts", "shortcuts", "cheatsheet", "cli", "hotkeys", "vscode", "vim", "tmux", "productivity", "reference"],
+  "homepage": "https://shortcut-tools.com",
+  "repository": { "type": "git", "url": "git+https://github.com/softcho-ux/shortcut-tools-cli.git" },
+  "bugs": { "url": "https://github.com/softcho-ux/shortcut-tools-cli/issues" },
+  "author": "shortcut-tools.com",
+  "license": "MIT",
+  "files": ["bin/", "README.md", "LICENSE"]
+}
